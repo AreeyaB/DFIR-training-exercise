@@ -4,12 +4,6 @@ This repository collects the digital forensics training exercises I have worked 
 
 All exercises use publicly available training datasets. **No real case data is included.**
 
-## Exercises
-
-| ID | Exercise | Platform | Tools | Status |
-|---|---|---|---|---|
-| [TE001-2026-MP](TE001-2026-MP/) | MaxPowers C Drive — disk image analysis | Windows | FTK | Report in progress |
-
 ## Repository Structure
 
 ```
